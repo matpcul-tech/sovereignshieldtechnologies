@@ -206,8 +206,8 @@ const LONGEVITY_PRODUCTS = [
 ];
 
 const AILT_PRODUCTS = [
-  {icon:"◈",name:"AILT LEADERSHIP OS",sub:"Adaptive Inclusive Leadership Theory — Published · Doctoral",desc:"The philosophical and governance foundation of everything Sovereign Shield builds. Six tools: Leadership Advisor, Self-Assessment, Meeting Architect, AI Readiness Scanner, Leadership Coach, 360 Feedback. 12-week course. Published on Amazon KDP.",url:"https://ailt-leadership.vercel.app",color:C.goldLight,tags:["IAC · PS · ECF","Doctoral Research","Amazon KDP","12-Week Course","6 Leadership Tools"],live:true,featured:true},
-  {icon:"⬡",name:"SOVEREIGNTY TENSION CONSTRUCT",sub:"AILT Original Research — Cost of Consistency",desc:"Two new theoretical constructs developed within AILT: Sovereignty Tension — the cognitive and organizational friction that occurs when Indigenous leaders operate within non-sovereign systems. Cost of Consistency — the compounding toll of cultural code-switching.",url:"https://ailt-leadership.vercel.app",color:C.goldBright,tags:["Sovereignty Tension","Cost of Consistency","Original Constructs","Journal Submitted","N=39,948"],live:true},
+  {icon:"◈",name:"AILT LEADERSHIP OS",sub:"Adaptive Inclusive Leadership Theory — Published · Doctoral",desc:"The philosophical and governance foundation of everything Sovereign Shield builds. Six tools: Leadership Advisor, Self-Assessment, Meeting Architect, AI Readiness Scanner, Leadership Coach, 360 Feedback. 12-week course. Published on Amazon KDP.",url:"https://www.ailt-leadership.com",color:C.goldLight,tags:["IAC · PS · ECF","Doctoral Research","Amazon KDP","12-Week Course","6 Leadership Tools"],live:true,featured:true},
+  {icon:"⬡",name:"SOVEREIGNTY TENSION CONSTRUCT",sub:"AILT Original Research — Cost of Consistency",desc:"Two new theoretical constructs developed within AILT: Sovereignty Tension — the cognitive and organizational friction that occurs when Indigenous leaders operate within non-sovereign systems. Cost of Consistency — the compounding toll of cultural code-switching.",url:"https://www.ailt-leadership.com",color:C.goldBright,tags:["Sovereignty Tension","Cost of Consistency","Original Constructs","Journal Submitted","N=39,948"],live:true},
   {icon:"◉",name:"AILT IN SOVEREIGNONE",sub:"Leadership Health Scores — Consumer Platform Integration",desc:"IAC, Psychological Safety, and ECF scores displayed alongside biometric vitals in SovereignOne. The AI leadership advisor connects high sovereignty tension to elevated stress biometrics and recommends recovery protocols.",url:"https://sovereignhealthcareos.com",color:C.greenLight,tags:["IAC Score","Psych Safety","ECF Score","SovereignOne Integration","Physical + Leadership"],live:true},
 ];
 
@@ -606,7 +606,7 @@ const Founder = () => (
             </div>
             <div style={{display:"flex",gap:10,flexWrap:"wrap"}}>
               <a href="mailto:matthew@sovereignshieldtechnologies.com" className="btn-primary" style={{fontSize:11,padding:"10px 18px"}}>Contact Matthew</a>
-              <a href="https://ailt-leadership.vercel.app" target="_blank" rel="noopener noreferrer" className="btn-secondary" style={{fontSize:11,padding:"10px 18px"}}>AILT Platform ↗</a>
+              <a href="https://www.ailt-leadership.com" target="_blank" rel="noopener noreferrer" className="btn-secondary" style={{fontSize:11,padding:"10px 18px"}}>AILT Platform ↗</a>
             </div>
           </div>
 
@@ -700,7 +700,7 @@ const Footer = () => (
         ))}
         <span style={{color:C.amberLight,fontFamily:"Rajdhani,sans-serif",fontSize:10,letterSpacing:1,textTransform:"uppercase",margin:"0 8px"}}>🧬 LongevityIQ</span>
         <span style={{color:C.goldLight,fontFamily:"Rajdhani,sans-serif",fontSize:10,letterSpacing:1,textTransform:"uppercase",margin:"0 8px"}}>◈ AILT</span>
-        <a href="https://ailt-leadership.vercel.app" target="_blank" rel="noopener noreferrer" style={{color:C.muted,textDecoration:"none",fontFamily:"Rajdhani,sans-serif",fontSize:10,letterSpacing:1,textTransform:"uppercase",transition:"color 0.2s"}} onMouseEnter={e=>e.target.style.color=C.goldLight} onMouseLeave={e=>e.target.style.color=C.muted}>Leadership OS</a>
+        <a href="https://www.ailt-leadership.com" target="_blank" rel="noopener noreferrer" style={{color:C.muted,textDecoration:"none",fontFamily:"Rajdhani,sans-serif",fontSize:10,letterSpacing:1,textTransform:"uppercase",transition:"color 0.2s"}} onMouseEnter={e=>e.target.style.color=C.goldLight} onMouseLeave={e=>e.target.style.color=C.muted}>Leadership OS</a>
       </div>
       <div style={{color:C.muted,fontSize:10,fontFamily:"Rajdhani,sans-serif",letterSpacing:1}}>© 2026 SOVEREIGN SHIELD TECHNOLOGIES LLC</div>
     </div>
