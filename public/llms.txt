@@ -9,7 +9,7 @@
 - [Chikasha Health OS](https://sovereignhealthcareos.com): sovereign preventive health platform.
 - [Chikasha Language OS](https://chikashaailanguageos.vercel.app): Chikashshanompa' language preservation.
 - [LongevityIQ](https://longevityiq.sovereignshieldtechnologies.com): wellness studio and franchise model for rural Oklahoma and Indian Country.
-- [AILT Leadership OS](https://ailt-leadership.vercel.app): practice tools for Adaptive Inclusive Leadership Theory.
+- [AILT Leadership OS](https://www.ailt-leadership.com): practice tools for Adaptive Inclusive Leadership Theory.
 
 ## More
 - [Company site](https://www.sovereignshieldtechnologies.com/)
