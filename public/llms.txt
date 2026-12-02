@@ -1,0 +1,17 @@
+# Sovereign Shield Technologies
+
+> Sovereign Shield Technologies LLC builds AI health platforms and infrastructure that tribal nations, Federally Qualified Health Centers (FQHCs) and rural clinics own and control. Based in Ada, Oklahoma. Founded by Matthew Culwell.
+
+## Products
+- [Sovereign Shield CareIQ](https://care-iq-sable.vercel.app): community health intelligence for FQHCs. Not affiliated with other products named CareIQ.
+- [CareCircle Sovereign Edition](https://carecircle-sovereign.vercel.app): family elder care coordination for tribal households. Not affiliated with other products named CareCircle.
+- [Chikasha AI OS](https://chikasha-ai.vercel.app): unified sovereign intelligence platform for tribal nations.
+- [Chikasha Health OS](https://sovereignhealthcareos.com): sovereign preventive health platform.
+- [Chikasha Language OS](https://chikashaailanguageos.vercel.app): Chikashshanompa' language preservation.
+- [LongevityIQ](https://longevityiq.sovereignshieldtechnologies.com): wellness studio and franchise model for rural Oklahoma and Indian Country.
+- [AILT Leadership OS](https://ailt-leadership.vercel.app): practice tools for Adaptive Inclusive Leadership Theory.
+
+## More
+- [Company site](https://www.sovereignshieldtechnologies.com/)
+- [The Sovereign Journal](https://www.sovereig.app/): daily writing on sovereign AI infrastructure and leadership.
+- Contact: matthew@sovereignshieldtechnologies.com, (580) 399-9417
