@@ -131,7 +131,7 @@ const Hero = ({setActiveTab}) => {
           <a href="#contact" className="btn-secondary">Request Demo</a>
         </div>
         <div className="fade-up-4" style={{display:"flex",gap:32,justifyContent:"center",flexWrap:"wrap"}}>
-          {[{v:"574",l:"Tribal Nations"},{v:"11",l:"Live Products"},{v:"100%",l:"Data Sovereignty"},{v:"$0",l:"Data Sold"},{v:"$3.4B+",l:"TAM"}].map((s,i)=>(
+          {[{v:"574",l:"Tribal Nations"},{v:"11",l:"Platforms Built"},{v:"Yours",l:"Data, Keys, Weights"},{v:"$0",l:"Data Sold"},{v:"$3.4B+",l:"TAM"}].map((s,i)=>(
             <div key={i} style={{textAlign:"center"}}>
               <div style={{color:C.goldLight,fontFamily:"Rajdhani,sans-serif",fontSize:28,fontWeight:700,letterSpacing:-1}}>{s.v}</div>
               <div style={{color:C.muted,fontSize:10,letterSpacing:2,fontFamily:"Rajdhani,sans-serif",textTransform:"uppercase"}}>{s.l}</div>
@@ -163,8 +163,8 @@ const Mission = () => (
         <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:14}}>
           {[
             {icon:"⬡",title:"Data Sovereignty",desc:"Zero data transmitted to external servers without tribal consent and governance",color:C.greenLight},
-            {icon:"◎",title:"Language Protection",desc:"Chikashshanompa' terms hashed at browser edge before any AI processing",color:C.goldLight},
-            {icon:"⊕",title:"Community Health",desc:"FQHC-grade preventive intelligence protecting 30M community health patients",color:C.tealLight},
+            {icon:"◎",title:"Language Protection",desc:"Protected language terms replaced with tokens before a prompt reaches any AI system",color:C.goldLight},
+            {icon:"⊕",title:"Community Health",desc:"FQHC-grade preventive intelligence built for community health centers",color:C.tealLight},
             {icon:"◈",title:"Owned Infrastructure",desc:"Models, data, and deployments owned by the institution — not licensed from outside vendors",color:C.goldLight},
           ].map((item,i)=>(
             <div key={i} className="product-card" style={{"--accent":item.color,padding:"20px"}}>
@@ -188,13 +188,13 @@ const CHIKASHA_PRODUCTS = [
   {icon:"⊕",name:"CHIKASHA HEALTH OS",sub:"Sovereign Preventive Health Platform",desc:"Precision preventive diagnostics, longitudinal health records, and AI care coordination, all within sovereign data walls. Zero PHI transmitted externally. Wearable connected.",url:"https://sovereignhealthcareos.com",color:C.greenLight,tags:["7-Tab Dashboard","Biomarker Tracking","Risk Engine","Wearable Connected","Shield Protected"],live:true,preview:HealthOSPreview},
   {icon:"◉",name:"CHIKASHA FOUNDATIONAL MODEL",sub:"Sovereign AI — Four Modes",desc:"The Nation's own AI with four distinct modes: Citizen, Healthcare, Language, and Leadership. Shield-protected on every query. Built to be routed to sovereign infrastructure.",url:"https://chikashcfm.vercel.app",color:C.greenLight,tags:["Citizen Mode","Healthcare Mode","Language Mode","Leadership Mode","Shield Active"],live:true},
   {icon:"◎",name:"CHIKASHA LANGUAGE OS",sub:"Sovereign Language Preservation",desc:"AI-powered Chikashshanompa' dictionary, phrase learning, cultural knowledge, and oral history preservation, Shield-protected so the language never leaves sovereign control.",url:"https://chikashaailanguageos.vercel.app",color:C.goldBright,tags:["Dictionary AI","Phrase Builder","Cultural Knowledge","Oral History","Shield Protected"],live:true},
-  {icon:"⬡",name:"SOVEREIGN PROMPT SHIELD",sub:"Data Protection Layer, USPTO Patent Pending",desc:"Intercepts every AI query before transmission. Detects PII, tribal enrollment data, and Chikashshanompa' terms, hashing them at the browser edge under tribal governance.",url:"https://chikashaai-promptshield12.vercel.app",color:C.goldLight,tags:["Hash Layer","HIPAA Aligned","Real-time Detection","Tribal Governance","USPTO Patent Pending"],live:true},
-  {icon:"◉",name:"CARECIRCLE SOVEREIGN EDITION",sub:"Family Elder Care — Tribal Health Connected",desc:"Family care coordination for Chickasaw elder households. Medication tracking, appointments, and care tasks — with the Sovereign Health OS clinical view built directly in for the family.",url:"https://carecircle-sovereign.vercel.app",color:C.greenLight,tags:["Medication Tracking","Appointment Sync","Health OS Connected","Shield Protected","Elder Care"],live:true},
+  {icon:"⬡",name:"SOVEREIGN PROMPT SHIELD",sub:"Data Protection Layer, USPTO Patent Pending",desc:"Intercepts every AI query before transmission. Detects PII, tribal enrollment data, and Chikashshanompa' terms, replacing them with tokens keyed by the nation's own secret before the prompt reaches any AI system.",url:"https://chikashaai-promptshield12.vercel.app",color:C.goldLight,tags:["Hash Layer","HIPAA Aligned","Real-time Detection","Tribal Governance","USPTO Patent Pending"],live:true},
+  {icon:"◉",name:"CARECIRCLE SOVEREIGN EDITION",sub:"Family Elder Care — Tribal Health Connected",desc:"Family care coordination for Chickasaw elder households. Medication tracking, appointments, and care tasks — with the Sovereign Health OS clinical view built directly in for the family.",url:"/carecircle",color:C.greenLight,tags:["Medication Tracking","Appointment Sync","Health OS Connected","Shield Protected","Elder Care"],live:true},
 ];
 
 const CARE_PRODUCTS = [
-  {icon:"⊕",name:"CAREIQ",sub:"FQHC Community Health Intelligence",desc:"AI-powered preventive health intelligence for Federally Qualified Health Centers. Risk stratification, care gap identification, and patient health scoring — protecting 30M community health patients.",url:"https://care-iq-sable.vercel.app",color:C.tealLight,tags:["Risk Stratification","Care Gap Engine","UDS Reporting","HIPAA Aligned","Shield Protected"],live:true,featured:true},
-  {icon:"◉",name:"CARECIRCLE FQHC EDITION",sub:"Family Elder Care — CareIQ Connected",desc:"Family care coordination for elder households served by FQHCs. Medication tracking, care tasks, and family coordination — with CareIQ clinical data shared directly to the family view.",url:"https://care-os-uo7x.vercel.app",color:C.tealLight,tags:["Medication Tracking","Care Tasks","CareIQ Built In","Shield Protected","Elder Care"],live:true},
+  {icon:"⊕",name:"CAREIQ",sub:"FQHC Community Health Intelligence",desc:"AI-powered preventive health intelligence for Federally Qualified Health Centers. Risk stratification, care gap identification, and patient health scoring, designed so the clinic keeps control of its data.",url:"/careiq",color:C.tealLight,tags:["Risk Stratification","Care Gap Engine","UDS Reporting","HIPAA Aligned","Shield Protected"],live:true,featured:true},
+  {icon:"◉",name:"CARECIRCLE FQHC EDITION",sub:"Family Elder Care — CareIQ Connected",desc:"Family care coordination for elder households served by FQHCs. Medication tracking, care tasks, and family coordination — with CareIQ clinical data shared directly to the family view.",url:"/carecircle",color:C.tealLight,tags:["Medication Tracking","Care Tasks","CareIQ Built In","Shield Protected","Elder Care"],live:true},
   {icon:"◈",name:"EDUIQ",sub:"Child Mental Health Early Warning",desc:"A student-centered intelligence platform connecting school, home, healthcare, and community services — with parents at the center of every decision. Identifies early warning signals across domains before a crisis develops.",url:"https://eduiq-jmkr8enhq-matpcul-7370s-projects.vercel.app",color:C.tealBright,tags:["Parent Controlled","School Connected","Mental Health AI","Shield Protected","Early Warning"],live:true},
   {icon:"⬡",name:"SOVEREIGN PROMPT SHIELD",sub:"Shared Data Protection Layer",desc:"The same identifier protection layer that powers Chikasha AI runs across every Care AI product. HIPAA-aligned, privacy-by-architecture, not just policy.",url:"https://chikashaai-promptshield12.vercel.app",color:C.tealLight,tags:["Hash Layer","HIPAA Aligned","Browser Edge","PHI Protection","Shared Infrastructure"],live:true},
 ];
@@ -301,7 +301,7 @@ const Products = ({activeTab,setActiveTab}) => (
           <div style={{background:`linear-gradient(135deg,${C.teal}20,${C.teal}10)`,border:`1px solid ${C.tealLight}30`,borderRadius:14,padding:"16px 20px",marginBottom:24,display:"flex",alignItems:"center",justifyContent:"space-between",flexWrap:"wrap",gap:12}}>
             <div>
               <div style={{color:C.tealBright,fontFamily:"Rajdhani,sans-serif",fontWeight:700,fontSize:16,letterSpacing:1,marginBottom:4}}>⊕ Care AI</div>
-              <div style={{color:C.boneDim,fontSize:13,lineHeight:1.6}}>Community health intelligence for FQHCs, elder care families, and schools — protecting 30M patients with the same sovereign data architecture. Built for the communities that need it most.</div>
+              <div style={{color:C.boneDim,fontSize:13,lineHeight:1.6}}>Community health intelligence for FQHCs, elder care families, and schools, built on the same sovereign data architecture. Built for the communities that need it most.</div>
             </div>
             <Pill label="4 Products · All Live" color={C.tealLight}/>
           </div>
@@ -428,14 +428,14 @@ const Technology = () => (
       <div style={{textAlign:"center",marginBottom:48}}>
         <div style={{color:C.greenLight,fontFamily:"Rajdhani,sans-serif",fontSize:10,letterSpacing:3,textTransform:"uppercase",marginBottom:12}}>The Architecture</div>
         <h2 style={{fontFamily:"Cormorant Garamond,serif",fontSize:"clamp(28px,4vw,44px)",fontWeight:300,color:C.bone,marginBottom:14}}>Sovereignty is <em style={{color:C.goldLight}}>architectural,</em> not cosmetic.</h2>
-        <p style={{color:C.boneDim,fontSize:16,maxWidth:560,margin:"0 auto",lineHeight:1.8}}>The Shield doesn't just brand queries as sovereign. It structurally prevents unauthorized data transmission at the browser edge — before any server ever sees the data.</p>
+        <p style={{color:C.boneDim,fontSize:16,maxWidth:560,margin:"0 auto",lineHeight:1.8}}>The Shield doesn't just brand queries as sovereign. It screens every prompt and replaces protected identifiers with tokens before the prompt reaches any AI system.</p>
       </div>
       <div style={{display:"flex",flexDirection:"column",gap:3,maxWidth:600,margin:"0 auto 48px",position:"relative"}}>
         {[
           {layer:"Citizen / Patient / Family",desc:"Types query on any device — phone, tablet, or desktop",color:C.boneDim,bg:C.panel},
           {layer:"Sovereign Prompt Shield",desc:"Screens AI queries for sensitive identifiers before they are sent to a model",color:C.goldLight,bg:`${C.gold}12`},
           {layer:"Platform AI Engine",desc:"Protected query processed by Chikasha AI or CareIQ — culturally grounded, clinically accurate, sovereignty-first",color:C.greenLight,bg:`${C.green}12`},
-          {layer:"Sovereign Infrastructure",desc:"Trace Fiber Network · FQHC-controlled servers · Tribal law · Zero external cloud dependency",color:C.goldBright,bg:`${C.gold}08`},
+          {layer:"Sovereign Infrastructure",desc:"Designed for nation-owned fiber, customer-controlled servers and tribal law, with no external cloud dependency",color:C.goldBright,bg:`${C.gold}08`},
         ].map((item,i)=>(
           <div key={i} style={{background:item.bg,border:`1px solid ${item.color}30`,borderRadius:10,padding:"16px 20px",display:"flex",alignItems:"center",gap:16}}>
             <div style={{color:item.color,fontFamily:"Rajdhani,sans-serif",fontWeight:700,fontSize:12,letterSpacing:0.5,minWidth:180}}>{item.layer}</div>
@@ -564,7 +564,7 @@ const Invest = () => (
       </div>
 
       <div style={{textAlign:"center"}}>
-        <a href="mailto:matpcul@gmail.com?subject=Sovereign Shield Investment Inquiry" className="btn-secondary">Contact for Investment Deck ↗</a>
+        <a href="mailto:matthew@sovereignshieldtechnologies.com?subject=Sovereign Shield Investment Inquiry" className="btn-secondary">Contact for Investment Deck ↗</a>
       </div>
     </div>
   </section>
@@ -596,7 +596,7 @@ const Founder = () => (
                 "BS Criminal Justice — Northeastern State University (2017)",
                 "Author: AILT: Leading Sovereign (Amazon KDP)",
                 "No-code founder — built entirely from a phone",
-                "11 live production deployments, zero venture capital",
+                "Eleven fully built and deployed platforms, zero venture capital",
               ].map((c,i)=>(
                 <div key={i} style={{display:"flex",gap:8,alignItems:"flex-start"}}>
                   <span style={{color:C.goldLight,fontWeight:700,flexShrink:0}}>+</span>
@@ -605,7 +605,7 @@ const Founder = () => (
               ))}
             </div>
             <div style={{display:"flex",gap:10,flexWrap:"wrap"}}>
-              <a href="mailto:matpcul@gmail.com" className="btn-primary" style={{fontSize:11,padding:"10px 18px"}}>Contact Matthew</a>
+              <a href="mailto:matthew@sovereignshieldtechnologies.com" className="btn-primary" style={{fontSize:11,padding:"10px 18px"}}>Contact Matthew</a>
               <a href="https://ailt-leadership.vercel.app" target="_blank" rel="noopener noreferrer" className="btn-secondary" style={{fontSize:11,padding:"10px 18px"}}>AILT Platform ↗</a>
             </div>
           </div>
@@ -618,7 +618,7 @@ const Founder = () => (
               Sovereign Shield Technologies exists because tribal nations and FQHCs deserve AI health infrastructure that was built for them — not extracted from them. Every product in this stack is governed by AILT principles, protected by Sovereign Prompt Shield, and designed to keep tribal member data sovereign from the moment it enters the system.
             </p>
             <p style={{color:C.boneDim,fontSize:14,lineHeight:1.9,marginBottom:20}}>
-              This is not a concept. Everything is live, accessible, and operational today. Built from Ada, Oklahoma. Owned by the Chickasaw Nation community. Designed for Indian Country and everyone who believes health data belongs to the person it came from.
+              This is not a concept. Eleven platforms are built and deployed today. Built from Ada, Oklahoma, so each partnering nation owns its own data. Designed for Indian Country and everyone who believes health data belongs to the person it came from.
             </p>
             <div style={{display:"flex",gap:10,flexWrap:"wrap"}}>
               <Pill label="Enrolled Chickasaw Nation" color={C.goldLight}/>
