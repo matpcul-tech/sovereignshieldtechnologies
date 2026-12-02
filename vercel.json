@@ -1,5 +1,7 @@
 {
   "rewrites": [
+    { "source": "/careiq", "destination": "/careiq/index.html" },
+    { "source": "/carecircle", "destination": "/carecircle/index.html" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
